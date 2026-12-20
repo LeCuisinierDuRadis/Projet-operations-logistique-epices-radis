@@ -5,7 +5,7 @@ Version simple : l'offre des épices au radis croît exponentiellement et la qua
 ## Hypothèses
 
 - Offre initiale : **100 tonnes**.
-- Croissance de l'offre : **10 % par an**.
+- Croissance de l'offre : **10 % par jour**.
 - QEC : **10 tonnes par commande**.
 
 ## Formule
